@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@protected": true,
+    "type": "@type",
+    "schema": "https://schema.org/",
+    "DriveRightCredential": "https://tdabeesing-eng.github.io/my-files/driveright.json#DriveRightCredential",
+    "sub": "https://tdabeesing-eng.github.io/my-files/driveright.json#sub",
+    "name": "schema:name",
+    "email": "schema:email",
+    "phone_number": "schema:telephone",
+    "birthdate": "schema:birthDate",
+    "gender": "schema:gender",
+    "street_address": "schema:streetAddress",
+    "locality": "schema:addressLocality",
+    "picture": "schema:image"
+  }
+}
